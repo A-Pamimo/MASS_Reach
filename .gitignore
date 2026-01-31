@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+.venv_crew/
+venv/
+env/
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+
+# Distribution / Build
+build/
+dist/
+*.spec
+
+# CrewAI / Agent logs
+*.db
+*.log
+logs/
+
+# Data (Optional: exclude raw data if sensitive, but keeping structure is good)
+# data/raw_leads.csv
+# data/enriched_leads.csv
+# data/outreach_drafts.csv
+
+# Agent artifacts
+.agent/
